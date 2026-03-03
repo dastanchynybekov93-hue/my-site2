@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Портфолио Дастанбек — фронтенд разработчик. Адаптивный сайт, таймер и презентация." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+        <header class="header">
+                        <div class="header-inner">
+                            <h1>Дастанбек</h1>
+                            <p>Фронтенд-разработчик — адаптивные интерфейсы и чистый код</p>
+                            <a class="cta" href="mailto:example@mail.com">Hire me</a>
+                        </div>
+        </header>
+    <main class="main">
+    <div class="start-text">
+    <ol>
+        <li>Базовое владение компьютером</li>
+        <li>Базовое знание в нейросетях</li>
+        <li>немного html и css</li>
+    </ol>
+    
+    <ul>    
+        <li>Могу сделать базовый сайт с таблицей</li>
+         <li>Так же могу сделать полноценный сайт но за 1-2 дня</li>
+    </ul>
+    </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Навык</th>
+                    <th>Уровень</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Базовый</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Базовый</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Начальный</td>
+                </tr>
+            </tbody>
+        </table>
+        <form>
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text">
+
+            <label for="email">Почта</label>
+            <input id="email" name="email" type="email">
+
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button id="submit" type="submit">Отправить</button>
+        </form>
+
+        <!-- photo section removed to keep layout clean -->
+
+        <!-- Секция таймера (фиксированное время, только запуск) -->
+        <section class="timer-section">
+            <h2>Таймер</h2>
+            <div class="timer-controls">
+                <button id="startTimer">Запустить</button>
+            </div>
+            <div class="timer-wrap">
+                <div id="timerProgress" class="timer-progress large">
+                    <svg class="progress-ring" viewBox="0 0 120 120" aria-hidden="true">
+                        <circle class="progress-ring__bg" cx="60" cy="60" r="54" />
+                        <circle class="progress-ring__stroke" cx="60" cy="60" r="54" />
+                    </svg>
+                    <div id="timerDisplay" class="timer-display">00:00</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- (Анимация машины удалена) -->
+    
+    <div class="container">
+        <div class="box">
+            <h3>Почему выбрать меня</h3>
+            <p>Я быстро учусь, умею делать адаптивные страницы и довожу проекты до конца.</p>
+        </div>
+        <div class="box">
+            <h3>Ответственный</h3>
+            <p>Сдаю задачи в срок, внимателен к деталям и открыт к правкам.</p>
+        </div>
+        <div class="box">
+            <h3>Креатив</h3>
+            <p>Ищу простые и стильные решения, чтобы продукт выглядел презентабельно.</p>
+        </div>
+        <div class="box">
+            <h3>Командный игрок</h3>
+            <p>Легко общаюсь, быстро вникаю в требования и работаю в команде.</p>
+        </div>
+        <div class="box">
+            <h3>Готов к новым задачам</h3>
+            <p>Работаю над улучшением навыков каждый день и беру сложные задачи.</p>
+        </div>
+    </div>
+    </main>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <p>© 2026 Дастанбек — фронтенд | Контакты: Tg:hello_man7263</p>
+            </div>
+        </footer>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
